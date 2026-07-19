@@ -1,0 +1,13 @@
+[build]
+  command = "npm run build"
+  publish = ".output/public"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# If the deployed site's API routes (/api/youtube-search, /api/bpm-lookup)
+# don't respond after deploy, this project's server target needs to be
+# switched from its current default (Cloudflare) to Netlify's function
+# format. In that case, connect this repo via Netlify's Git-based deploy
+# instead of drag-and-drop — Netlify will then auto-detect the framework
+# and configure the correct server adapter.
